@@ -3,4 +3,4 @@ opencv-python
 numpy
 pyyaml
 pillow
-mlflow
+pytorch

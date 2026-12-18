@@ -1,17 +1,4 @@
-"""Phase 1 dataset audit: label integrity, duplicates and split leakage.
 
-Read-only: writes reports to ./audit/phase1/ and changes no dataset files.
-
-Checks
-  - label/image pairing: orphan labels, images with no label file, empty labels
-  - label lines: wrong field count, bad class id, non-numeric, out-of-image
-    coordinates, zero/tiny boxes
-  - duplicate boxes in one image (same class, IoU > 0.9) and conflicting
-    boxes (different class, IoU > 0.9: same object labeled twice)
-  - exact duplicate images (MD5) within and across splits
-  - near-duplicate images across splits (perceptual dHash): leakage
-  - class / box-size statistics per split
-"""
 import csv
 import hashlib
 import json

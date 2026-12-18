@@ -1,0 +1,6 @@
+path: C:\Users\CV\Desktop\dataset_combined_corrected
+train: train/images
+val: valid/images
+test: test/images
+nc: 6
+names: ["civilian_vehicle", "military_aircraft", "military_tank", "military_truck", "military_vehicle", "soldier"]

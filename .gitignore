@@ -1,0 +1,23 @@
+# Never commit data, images or weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tif
+*.tiff
+images/
+labels/
+dataset_combined*/
+datasets/
+runs/
+yolo_runs/
+mlruns/
+*.db
+__pycache__/
+.ipynb_checkpoints/
+.env

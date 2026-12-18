@@ -19,7 +19,7 @@ YOLOv8 detector for 6 classes: civilian vehicles, military aircraft, tanks, truc
 |---|---|
 | `preprocessing/` | `clean_yolo_exact_duplicates.py`: removes duplicate images across train/val/test (prevents data leakage)<br>`merge_classes.py`: merges 20 aircraft types + 4 military classes into 5 military classes<br>`build_combined.py`: combines civilian, military and UAV soldier data into the final 6-class dataset, with Poisson-Gaussian noise augmentation on train |
 | `dataset_cleaning/` | `audit_phase1.py`: checks label format, duplicates and train/val/test leakage<br>`audit_phase2b.py`: YOLO  consensus audit that flags wrong classes and missing boxes<br>`fix_step3_blocks.py`: fixes wrong class labels after visual review<br>`apply_missing_all.py`: adds the visually verified missing boxes |
-| `training/` | `train.py` (YOLOv8s, 640 px, 25 epochs) and the Colab notebook `dataset_5class_train.ipynb` |
+| `training/` | `train.py` (YOLOv8s, 640 px, 25 epochs) |
 | `testing/` | `test.py`: evaluation on the test split |
 | `results/` | Metrics and curves from the training run (`results.csv`, `args.yaml`, confusion matrices, PR curves) |
 | `data.yaml` | Dataset config. Set `path` to your dataset folder. |
